@@ -18,8 +18,11 @@ const router = createBrowserRouter([
       { path: "pokemon", Component: PokemonList },
       { path: "pokemon/:id", Component: PokemonDetail },
     ],
+
   },
-]);
+],
+  { basename: import.meta.env.BASE_URL }
+);
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
